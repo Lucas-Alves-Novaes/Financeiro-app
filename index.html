@@ -120,12 +120,12 @@ code{overflow-wrap:anywhere;font-size:13px}
  .duo{height:min(118vw,560px)}
  .duo .phone{width:min(60%,300px)}
  .tour .head{display:contents}.tour h2{order:0}.tour .phone{order:1;width:min(100%,276px);margin:8px auto 0}.tour .fine{order:3;text-align:center}
- .tabs{order:2;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;margin:4px 0 0;background:#fff;border-radius:24px;padding:8px 4px 0;box-shadow:0 10px 34px #0f172a12;position:relative;padding-bottom:104px}
+ .tabs{order:2;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin:4px 0 0;background:#fff;border-radius:24px;padding:8px 4px 0;box-shadow:0 10px 34px #0f172a12;position:relative;padding-bottom:104px}
  .tabs button{position:static;display:flex;flex-direction:column;gap:5px;padding:4px 0;border-radius:14px;text-align:center}
  .tabs [aria-selected=true]{background:none;box-shadow:none;color:var(--blue)}
  .tabs i{width:46px;height:34px;border-radius:17px;background:none;color:var(--mut)}
  .tabs b{font-size:13px;letter-spacing:0}
- .tabs span{position:absolute;inset:auto 18px 14px;display:block;opacity:0;height:76px;transition:opacity .3s;text-align:center;pointer-events:none}
+ .tabs span{grid-column:auto;position:absolute;inset:auto 18px 14px;display:block;opacity:0;height:76px;transition:opacity .3s;text-align:center;pointer-events:none}
  .tabs [aria-selected=true] span{opacity:1}
  .cards article,.cards .big{grid-column:span 6!important}.cards .big{min-height:0}.cards .big img{margin-bottom:-60%}
  .get ol{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -151,15 +151,15 @@ code{overflow-wrap:anywhere;font-size:13px}
 <nav aria-label="Principal">
   <a class="logo" href="#topo"><img src="icon.png" alt="">Contabilizar</a>
   <a href="#telas">Telas</a><a href="#recursos">Recursos</a><a href="#instalar">Como instalar</a>
-  <a class="go" href="contabilizar-3.23.0.apk" download>Baixar</a>
+  <a class="go" href="contabilizar-3.24.0.apk" download>Baixar</a>
 </nav>
 
 <header class="band hero" id="topo"><div class="in">
   <div class="txt">
     <h1>Suas finanças, sozinho ou em família</h1>
-    <p class="lead">Contas, cartões, extratos e vales num só lugar, com o saldo de cada banco e quanto sobra no fim do mês.</p>
-    <a class="btn" href="contabilizar-3.23.0.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Baixar para Android</a>
-    <p class="meta">Versão 3.23.0 · 79 MB · arquivo APK</p>
+    <p class="lead">Contas, cartões, vales e investimentos num só lugar. Importe o extrato e o saldo fica igual ao do banco.</p>
+    <a class="btn" href="contabilizar-3.24.0.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Baixar para Android</a>
+    <p class="meta">Versão 3.24.0 · 77 MB · arquivo APK</p>
   </div>
   <div class="duo">
     <div class="phone b"><img src="t-saldos.webp" width="640" height="1351" alt="Tela Saldos: total e saldo de cada conta, por pessoa e por banco"></div>
@@ -203,8 +203,8 @@ code{overflow-wrap:anywhere;font-size:13px}
   <h2>Menos digitação, mais clareza</h2>
   <div class="cards">
     <article class="big blue"><div><h3>Cada banco com o seu saldo</h3><p>Cadastre suas contas, a carteira digital e o dinheiro vivo. O total é a soma de tudo.</p></div><img src="t-nova.webp" width="640" height="1223" loading="lazy" alt="Cadastro de conta com a lista de bancos"></article>
-    <article class="big"><div><h3>Vale-alimentação e refeição à parte</h3><p>VA e VR têm saldo próprio e também aceitam extrato. As compras saem do vale, não do seu dinheiro.</p></div><img src="t-va.webp" width="640" height="1261" loading="lazy" alt="Tela do VA com saldo e gastos do mês"></article>
-    <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6v18h12V7zM14 3v4h4M12 17v-6m-3 3 3-3 3 3"/></svg><h3>PDF, Excel ou print</h3><p>Importe o extrato ou a fatura. O app compara com o que já existe e lança só o que falta.</p></article>
+    <article class="big"><div><h3>Vale-alimentação e refeição à parte</h3><p>Escolha a empresa do seu vale. VA e VR têm saldo próprio e também aceitam extrato.</p></div><img src="t-va.webp" width="640" height="1261" loading="lazy" alt="Tela do VA com saldo e gastos do mês"></article>
+    <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6v18h12V7zM14 3v4h4M12 17v-6m-3 3 3-3 3 3"/></svg><h3>PDF, Excel ou print</h3><p>Importe o extrato ou a fatura. O app compara com o que já existe, lança só o que falta e acerta o saldo.</p></article>
     <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 21h4"/></svg><h3>Lembrete de vencimento</h3><p>Aviso no celular dois dias antes e no dia da conta.</p></article>
     <article class="last"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-7 7-7s7 3 7 7M17 4a4 4 0 0 1 0 8M22 21c0-3-1-5-3-6"/></svg><h3>Só você ou o grupo todo</h3><p>Use sozinho ou compartilhe com a família. Cada pessoa vê o que entrou e saiu.</p></article>
     <article class="half"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><h3>Números de conta ficam de fora</h3><p>O arquivo do extrato é lido no próprio celular. Agência, conta, número do cartão e CPF não são guardados.</p></article>
@@ -220,13 +220,13 @@ code{overflow-wrap:anywhere;font-size:13px}
     <li>Se o Android pedir, <b>permita</b> que o navegador instale apps.</li>
     <li>Toque em <b>Instalar</b>. Quem já usa o app instala por cima e mantém os dados.</li>
   </ol>
-  <a class="btn" href="contabilizar-3.23.0.apk" download>Baixar versão 3.23.0</a>
+  <a class="btn" href="contabilizar-3.24.0.apk" download>Baixar versão 3.24.0</a>
 </div></section>
 </main>
 
 <footer class="band"><div class="in">
   <p>Só para Android. Instale apenas o arquivo baixado desta página. As marcas dos bancos pertencem aos respectivos donos; o Contabilizar não tem vínculo com eles.</p>
-  <details><summary>Conferir o arquivo (SHA-256)</summary><code>b405042bc75b070418e58f796a2511affad158f8cba4abddd662a24d706c01f1</code></details>
+  <details><summary>Conferir o arquivo (SHA-256)</summary><code>21bc1bc6ce2df276123710c9a65d687bd293dbc43d13aca99a510670aa36a2b8</code></details>
 </div></footer>
 
 <script>
@@ -237,8 +237,10 @@ const S=[
  ['inicio','Início','O mês num olhar: saldo, o que falta entrar e o que falta pagar.','M4 11l8-7 8 7v9h-5v-6H9v6H4z'],
  ['conta','Contas','Abra um banco e veja os movimentos, o previsto e a conferência.','M3 9l9-5 9 5M5 9v9m5-9v9m4-9v9m5-9v9M3 20h18'],
  ['imp','Importar','Confira cada movimento antes de lançar. Nada entra repetido.','M14 3H6v18h12V7zM14 3v4h4M12 17v-6m-3 3 3-3 3 3'],
- ['cartoes','Cartões','Fatura, limite e quantas parcelas ainda faltam.','M3 6h18v12H3zM3 10h18M7 15h3'],
- ['analise','Análise','Recebido e pago por mês, trimestre, semestre ou ano.','M4 20V10m5 10V4m5 16v-7m5 7V8']];
+ ['cartoes','Cartões','Cada cartão na cor do banco, com fatura, limite e parcelas.','M3 6h18v12H3zM3 10h18M7 15h3'],
+ ['analise','Análise','Recebido e pago por mês, trimestre, semestre ou ano.','M4 20V10m5 10V4m5 16v-7m5 7V8'],
+ ['invest','Investir','Quanto tem em cada banco e quanto está rendendo.','M4 17l6-6 4 4 7-8M15 7h6v6'],
+ ['escuro','Escuro','Claro, escuro ou automático, como preferir.','M20 14a8 8 0 1 1-9-10 7 7 0 0 0 9 10z']];
 const tabs=$('tabs'),track=$('track');
 tabs.innerHTML=S.map((s,i)=>`<button role="tab" id="tab${i}" aria-selected="${!i}" tabindex="${i?-1:0}"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${s[3]}"/></svg></i><b>${s[1]}</b><span><em>${s[2]}</em></span></button>`).join('');
 track.innerHTML=S.map((s,i)=>`<img src="t-${s[0]}.webp" width="640" height="1351" alt="Tela ${s[1]}: ${s[2]}"${i?' loading="lazy"':''}>`).join('');
