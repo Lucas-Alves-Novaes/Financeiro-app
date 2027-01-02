@@ -32,7 +32,7 @@ p{margin:0;text-wrap:pretty}
 .lead{font-size:clamp(17px,1.6vw,20px);max-width:33em}
 :focus-visible{outline:3px solid #ff8fb1;outline-offset:3px}
 
-nav{position:fixed;inset:12px max(5vw,14px) auto;z-index:9;max-width:1160px;margin:auto;display:flex;align-items:center;gap:22px;padding:8px 8px 8px 12px;border-radius:20px;background:#ffffffe8;box-shadow:0 8px 30px #0f172a1f;font-weight:600;font-size:15px}
+nav{position:fixed;inset:12px max(5vw,14px) auto;z-index:9;max-width:1160px;margin:auto;display:flex;align-items:center;gap:22px;padding:8px 8px 8px 12px;border-radius:20px;background:#fff;box-shadow:0 8px 30px #0f172a1f;font-weight:600;font-size:15px}
 nav a{color:var(--ink);text-decoration:none}
 nav .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;margin-right:auto;letter-spacing:-.02em}
 nav img{width:34px;height:34px;flex:none;border-radius:9px}
@@ -117,7 +117,7 @@ nav .go:hover{background:var(--deep)}
 .get li b{color:#fff}
 footer{background:var(--ink);color:#cbd3e6;font-size:15px}
 footer.band{padding-block:36px}
-footer p{max-width:70ch}
+footer p{max-width:70ch}.legal{margin-top:12px}.legal a{display:inline-block;padding:10px 0;color:#fff}.cards p a{color:var(--deep)}
 summary{cursor:pointer;min-height:44px;padding-top:10px;font-weight:600}
 code{overflow-wrap:anywhere;font-size:13px}
 
@@ -160,17 +160,17 @@ code{overflow-wrap:anywhere;font-size:13px}
 <nav aria-label="Principal">
   <a class="logo" href="#topo"><img src="icon.png" alt="">Contabilizar</a>
   <a href="#telas">Telas</a><a href="#recursos">Recursos</a><a href="#instalar">Como instalar</a><a href="https://contabilizar.web.app/app/">Abrir no Windows</a>
-  <a class="go" href="contabilizar-3.44.0-arm64.apk" download>Baixar</a>
+  <a class="go" href="contabilizar-3.45.0-arm64.apk" download>Baixar</a>
 </nav>
 
 <header class="band hero" id="topo"><div class="in">
   <div class="txt">
     <h1>Suas finanças, sozinho ou em família</h1>
     <p class="lead">Contas, cartões, vales e investimentos num só lugar. Importe o extrato e o saldo fica igual ao do banco.</p>
-    <a class="btn" href="contabilizar-3.44.0-arm64.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Baixar para Android</a>
+    <a class="btn" href="contabilizar-3.45.0-arm64.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Baixar para Android</a>
     <a class="btn win" href="https://contabilizar.web.app/app/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v11H3zM8 20h8M12 16v4"/></svg>Abrir no Windows</a>
     <p class="meta"><b>Windows:</b> abre no navegador, sem baixar nada. <a href="#windows">Veja como instalar</a>.</p>
-    <p class="meta"><b>Android:</b> versão 3.44.0 · 19 MB · arquivo APK<br>Apareceu "app não instalado"? Seu celular usa a <a href="contabilizar-3.44.0.apk" download>versão para celulares mais antigos</a> (33 MB).</p>
+    <p class="meta"><b>Android:</b> versão 3.45.0 · 19 MB · arquivo APK<br>Apareceu "app não instalado"? Seu celular usa a <a href="contabilizar-3.45.0.apk" download>versão para celulares mais antigos</a> (33 MB).</p>
   </div>
   <div class="duo">
     <div class="lap"><div><img src="t-windows.webp" width="1360" height="850" alt="Contabilizar no Windows: menu do lado e a tela Análise com recebido, pago e o gráfico mês a mês" fetchpriority="high"></div></div>
@@ -221,7 +221,10 @@ code{overflow-wrap:anywhere;font-size:13px}
     <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 12h16M12 12v7"/></svg><h3>Divida uma compra</h3><p>Uma compra do mercado pode ter comida, limpeza e farmácia. Separe por categoria e crie subcategorias.</p></article>
     <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 1 1 16 0M12 18l4-6"/></svg><h3>Aviso antes de estourar</h3><p>Defina um limite por categoria. O app avisa quando está perto e mostra em que dia ele deve acabar.</p></article>
     <article class="last"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v11H3zM8 20h8M12 16v4"/></svg><h3>Windows, Excel e quadro</h3><p>Use também no computador, exporte tudo para o Excel e veja o saldo na tela inicial do celular.</p></article>
-    <article class="half"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><h3>Números de conta ficam de fora</h3><p>O arquivo do extrato é lido no próprio aparelho. Agência, conta, número do cartão e CPF não são guardados. A leitura das notificações vem desligada e pode ser desligada quando quiser.</p></article>
+    <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><h3>Fale ou mostre o comprovante</h3><p>Diga "gastei 45 reais na padaria" ou envie o comprovante do Pix. O app preenche e você confirma.</p></article>
+    <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l-4-4M17 20V4l4 4"/></svg><h3>Quem deve a quem</h3><p>Marque os gastos divididos. O app soma tudo e mostra quanto falta acertar entre vocês.</p></article>
+    <article class="last"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14v12H5zM9 8V4h6v4M9 12v4M15 12v4"/></svg><h3>Quanto custou a viagem</h3><p>Junte os gastos de uma viagem, festa ou reforma e veja o total. E o que for apagado fica 30 dias na lixeira.</p></article>
+    <article class="half"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><h3>Dados do banco e do cartão não ficam salvos</h3><p>Agência, conta, número do cartão e CPF são retirados pelo próprio app, mesmo que apareçam no extrato ou no print. O arquivo é lido no seu aparelho e não é guardado. <a href="privacidade.html">Privacidade e LGPD</a></p></article>
     <article class="half"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M8.5 15.500a5 5 0 0 1 5-1.300M5 12a10 10 0 0 1 4-2.500M19 12a10 10 0 0 0-5-2.800M2 8.500A15 15 0 0 1 6 6M22 8.500A15 15 0 0 0 11 5M12 19h.01"/></svg><h3>Funciona sem internet</h3><p>Lance onde estiver. Quando a conexão volta, os celulares do grupo se atualizam.</p></article>
   </div>
 </div></section>
@@ -235,7 +238,7 @@ code{overflow-wrap:anywhere;font-size:13px}
     <li>Se o Android pedir, <b>permita</b> que o navegador instale apps.</li>
     <li>Toque em <b>Instalar</b>. Quem já usa o app instala por cima e mantém os dados.</li>
   </ol>
-  <a class="btn" href="contabilizar-3.44.0-arm64.apk" download>Baixar versão 3.44.0</a>
+  <a class="btn" href="contabilizar-3.45.0-arm64.apk" download>Baixar versão 3.45.0</a>
   <h3 id="windows">No Windows</h3>
   <ol class="three">
     <li>Clique em <b>Abrir no Windows</b>, no Edge ou no Chrome.</li>
@@ -248,6 +251,7 @@ code{overflow-wrap:anywhere;font-size:13px}
 
 <footer class="band"><div class="in">
   <p>Para Android e Windows. No Android, instale apenas o arquivo baixado desta página. As marcas dos bancos pertencem aos respectivos donos; o Contabilizar não tem vínculo com eles.</p>
+  <p class="legal"><a href="privacidade.html">Privacidade e LGPD</a></p>
 </div></footer>
 
 <script>
