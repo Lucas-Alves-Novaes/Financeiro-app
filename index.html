@@ -57,9 +57,13 @@ nav .go:hover{background:var(--deep)}
 .duo{position:relative;align-self:end;height:clamp(420px,50vw,640px)}
 .phone{background:#0b1022;border-radius:46px;padding:9px;box-shadow:0 0 0 1.5px #3a4266,0 40px 80px #0a123f73}
 .phone>img,.track{border-radius:38px}
-.duo .phone{position:absolute;width:min(56%,318px);transition:transform .6s var(--ease)}
-.duo .a{right:4%;top:0;z-index:2;transform:translateY(var(--p1,0))}
-.duo .b{left:2%;top:13%;transform:rotate(-7deg) translateY(var(--p2,0))}
+.duo .phone,.lap{position:absolute;transition:transform .6s var(--ease)}
+.duo .a{right:0;top:30%;width:min(36%,232px);border-radius:34px;padding:7px;z-index:2;transform:translateY(var(--p1,0))}
+.duo .a img{border-radius:28px}
+.lap{left:0;top:2%;width:94%;transform:translateY(var(--p2,0))}
+.lap div{background:#0b1022;border-radius:18px 18px 0 0;padding:10px 10px 14px;box-shadow:0 0 0 1.5px #3a4266}
+.lap img{width:100%;border-radius:8px}
+.lap::after{content:"";display:block;height:16px;margin:0 -4%;border-radius:4px 4px 16px 16px;background:linear-gradient(#dfe5f5,#98a3c4);box-shadow:0 34px 60px #0a123f8c}
 
 .tour .in{display:grid;grid-template-columns:minmax(0,1fr) 336px;gap:20px clamp(32px,8vw,120px);align-items:center}
 .tabs{display:grid;gap:6px;margin-top:30px}
@@ -121,8 +125,9 @@ code{overflow-wrap:anywhere;font-size:13px}
  nav a:not(.logo):not(.go){display:none}
  .hero .in,.tour .in,.pix .in{grid-template-columns:minmax(0,1fr)}
  .hero .txt{padding-bottom:12px}
- .duo{height:min(118vw,560px)}
- .duo .phone{width:min(60%,300px)}
+ .duo{height:min(92vw,620px);margin-top:20px}
+ .lap{left:3%;width:91%}.lap div{border-radius:12px 12px 0 0;padding:6px 6px 9px}.lap img{border-radius:5px}.lap::after{height:10px}
+ .duo .a{top:26%;width:min(35%,230px);border-radius:24px;padding:5px}.duo .a img{border-radius:19px}
  .tour .head{display:contents}.tour h2{order:0}.tour .phone{order:1;width:min(100%,276px);margin:8px auto 0}.tour .fine{order:3;text-align:center}
  .tabs{order:2;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin:4px 0 0;background:#fff;border-radius:24px;padding:8px 4px 0;box-shadow:0 10px 34px #0f172a12;position:relative;padding-bottom:104px}
  .tabs button{position:static;display:flex;flex-direction:column;gap:5px;padding:4px 0;border-radius:14px;text-align:center}
@@ -138,7 +143,7 @@ code{overflow-wrap:anywhere;font-size:13px}
 @media(min-width:861px) and (max-width:1020px){.cards article{grid-column:span 3}.cards .big,.cards .last{grid-column:span 6}}
 @media(max-width:420px){.get ol,.get h3+ol.three{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:no-preference){
- .duo .phone{animation:up 1s var(--ease) backwards}.duo .b{animation-delay:.12s}
+ .duo .phone,.lap{animation:up 1s var(--ease) backwards}.duo .a{animation-delay:.12s}
  .coin.go{animation:fly .75s var(--ease)}.coin.out{animation:out .75s var(--ease)}
  @supports(animation-timeline:view()){
   .cards article,.get li,.demo{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
@@ -168,7 +173,7 @@ code{overflow-wrap:anywhere;font-size:13px}
     <p class="meta"><b>Android:</b> versão 3.43.0 · 19 MB · arquivo APK<br>Apareceu "app não instalado"? Seu celular usa a <a href="contabilizar-3.43.0.apk" download>versão para celulares mais antigos</a> (33 MB).</p>
   </div>
   <div class="duo">
-    <div class="phone b"><img src="t-saldos.webp" width="640" height="1351" alt="Tela Saldos: total e saldo de cada conta, por pessoa e por banco"></div>
+    <div class="lap"><div><img src="t-windows.webp" width="1360" height="850" alt="Contabilizar no Windows: menu do lado e a tela Análise com recebido, pago e o gráfico mês a mês" fetchpriority="high"></div></div>
     <div class="phone a"><img src="t-inicio.webp" width="640" height="1351" alt="Tela inicial: saldo total, o que falta receber e pagar, VA e VR" fetchpriority="high"></div>
   </div>
 </div></header>
@@ -251,6 +256,7 @@ const calm=matchMedia('(prefers-reduced-motion:reduce)');
 const $=id=>document.getElementById(id);
 const S=[
  ['inicio','Início','O mês num olhar: saldo, o que falta entrar e o que falta pagar.','M4 11l8-7 8 7v9h-5v-6H9v6H4z'],
+ ['saldos','Saldos','O total e o saldo de cada conta, por pessoa e por banco.','M3 7h16v13H3zM3 7l12-4v4M15 13h4'],
  ['conta','Contas','Abra um banco e veja os movimentos, o previsto e a conferência.','M3 9l9-5 9 5M5 9v9m5-9v9m4-9v9m5-9v9M3 20h18'],
  ['imp','Importar','Confira cada movimento antes de lançar. Nada entra repetido.','M14 3H6v18h12V7zM14 3v4h4M12 17v-6m-3 3 3-3 3 3'],
  ['cartoes','Cartões','Cada cartão na cor do banco, com fatura, limite e parcelas.','M3 6h18v12H3zM3 10h18M7 15h3'],
